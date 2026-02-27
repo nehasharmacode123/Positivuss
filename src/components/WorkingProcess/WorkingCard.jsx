@@ -19,8 +19,8 @@ const WorkingCard = (props) => {
     }
 
     return (
-        <div style={{ background: Color }} className='w-full rounded-[20px] md:rounded-[30px] xl:rounded-[50px] border-b-4 mb-[4vw] md:mb-10 transition-colors duration-300 ease-in-out '>
-            <div className='h-[10vh] xl:h-[20vh] w-full flex justify-between items-center px-[4vw]'>
+        <div style={{ background: Color }} className='w-full rounded-[5vw] sm:rounded-[20px] md:rounded-[30px] xl:rounded-[50px] border-b-2 sm:border-b-4 mb-[2vw] sm:mb-[4vw] md:mb-10 transition-colors duration-300 ease-in-out '>
+            <div className='h-[20vw] sm:h-[17vw] md:h-[10vw] xl:h-[13vw] w-full flex justify-between items-center px-[4vw]'>
                 <div className='flex items-center gap-5'>
                     <p className='font-semibold text-[4vw] xl:text-8xl'>{props.dets.Srno}</p>
                     <p className='font-semibold text-[3vw] xl:text-5xl'>{props.dets.Name}</p>

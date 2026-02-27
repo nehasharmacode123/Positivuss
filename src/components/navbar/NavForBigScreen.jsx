@@ -16,9 +16,9 @@ const NavForBigScreen = () => {
 
   return (
     <div className="z-10 pb-5  bg-white left-0  px-[5vw] xl:px-[7vw] pt-[3vw] xl:pt-[2vw] h-[11vw] md:h-[7vw]  w-full flex items-center justify-between font-[font1] fixed top-0">
-      <div onClick={() => { scrollToSection('home') }} className='flex w-1/4 gap-4 items-center h-full '>
+      <div onClick={() => { scrollToSection('home') }} className='flex w-1/4 gap-1 sm:gap-4 items-center h-3 sm:h-full '>
         <img className='h-full xl:h-1/2 object-cover cursor-pointer' src={logo} alt="broken img" />
-        <h1 className='text-[3.3vw] xl:text-[2.5vw] font-semibold  cursor-pointer'>Positivus</h1>
+        <h1 className='sm:text-[3.3vw] xl:text-[2.5vw] font-semibold  cursor-pointer'>Positivus</h1>
       </div>
       <div className='lg:flex hidden capitalize h-full justify-center items-center  text-[1.4vw] gap-8 whitespace-nowrap'>
         <div onClick={() => { scrollToSection('about') }} className='cursor-pointer active:scale-95'> About us </div>

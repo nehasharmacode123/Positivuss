@@ -3,7 +3,7 @@ import React from 'react'
 const Navigation = () => {
     return (
         <div className='my-[2.5vw] w-full h-1/2 items-center md:h-1/3 text-white flex flex-col  md:flex-row '>
-            <div className='  md:text-[1.2vw] md:h-full w-full  md:w-[40%] flex flex-col md:items-start items-center text-center md:py-0 py-[2vw]  md:justify-between'>
+            <div className=' text-[3vw]  md:text-[1.2vw] md:h-full w-full  md:w-[40%] flex flex-col md:items-start items-center text-center md:py-0 py-[2vw]  md:justify-between'>
                 <div className="flex justify-center md:justify-start">
                     <h4 className='bg-[#B9FF66] text-black font-semibold inline py-1 px-3 rounded-[10px]'>Contact us:</h4>
                 </div>

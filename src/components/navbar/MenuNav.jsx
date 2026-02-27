@@ -46,13 +46,13 @@ const MenuNav = () => {
         <div className='lg:hidden'>
             <div onClick={() => {
                 setmenu('open')
-            }} className='fixed top-0 right-0 z-11 py-[2vw]  px-[4vw]  text-[5vw] '>
+            }} className='fixed top-0 right-0 z-11 py-[2vw]  px-[4vw]  sm:text-[5vw] '>
                 <HiOutlineMenuAlt3 />
             </div>
             <div ref={menuref} className='h-0 w-[100vw] overflow-hidden fixed top-0  left-0 bg-zinc-800 z-20 '>
                 <div onClick={() => {
                     setmenu('close')
-                }} style={{ display: cross }} className='fixed text-white top-0 right-0 z-11 py-[2vw]  px-[4vw]  text-[5vw] '>
+                }} style={{ display: cross }} className='fixed text-white top-0 right-0 z-11 py-[2vw]  px-[4vw]  sm:text-[5vw] '>
                     <ImCross />
                 </div>
 

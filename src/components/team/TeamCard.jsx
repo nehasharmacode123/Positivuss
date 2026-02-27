@@ -2,7 +2,7 @@ import React from 'react'
 
 const TeamCard = (props) => {
     return (
-        <div className=' shrink-0 xl:h-[30vw] w-[43vw] xl:w-[27vw] mb-10 rounded-[5vw]  lg:rounded-[50px] border-1 p-[3vw] xl:p-[2vw] border-b-4 md:border-b-8'>
+        <div className=' shrink-0 xl:h-[29vw] w-[43vw] xl:w-[27vw] mb-10 rounded-[5vw]  lg:rounded-[50px] border-1 p-[3vw] xl:p-[2vw] border-b-4 md:border-b-8'>
             <div className='flex h-[9vw] md:h-[7vw] w-full gap-5 '>
                 <div className='h-full shrink-0'>
                     <img className='h-full  object-contain' src={props.dets.img} alt="" />

@@ -10,7 +10,7 @@ const Navigation = () => {
                 <p>Address: 1234 Main St <br />Moonstone City, Stardust State 12345
                 </p>
             </div>
-            <div className='flex justify-center items-center gap-5 h-full w-[60%] bg-[#292A32] rounded-[25px]'>
+            <div className='flex justify-center items-center gap-5 h-full w-[60%] bg-[#292A32] rounded-[2.2vw] xl:rounded-[25px]'>
                 <input className='border-1 w-2/5 text-[1.5vw] p-[1vw] rounded-[10px]' type="email" name="Email"  placeholder='Email' id="" />
                 <button className='bg-[#B9FF66] text-black active:scale-95 w-2/5 text-[1.5vw] p-[1vw] rounded-[10px]  '>Subscribe to News</button>
             </div>

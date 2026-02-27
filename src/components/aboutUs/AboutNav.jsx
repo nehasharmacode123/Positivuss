@@ -6,12 +6,12 @@ import { FaTwitter } from "react-icons/fa";
 const AboutNav = () => {
     return (
         <div className='w-full flex items-center'>
-            <div className="backdrop-hue-rotate-30 text-white h-[4.5vw]  w-full flex items-center justify-between font-[font1] ">
-                <div className='flex w-1/4 gap-4 items-center h-full '>
+            <div className="backdrop-hue-rotate-30 text-white h-[2vw] xl:h-[3.5vw]  w-full flex items-center justify-between font-[font1] ">
+                <div className='flex  w-1/4 gap-4 items-center h-full '>
                     <img className=' h-full   xl:h-1/2 object-cover invert-100' src={logo} alt="broken img" />
-                    <h1 className='text-[3.3vw] xl:text-[2.5vw] font-semibold  '>Positivus</h1>
+                    <h1 className='md:text-[2.2vw] xl:text-[2vw] font-semibold  '>Positivus</h1>
                 </div>
-                <div className='xl:flex cursor-pointer capitalize h-full justify-center items-center hidden text-4xl gap-15 whitespace-nowrap'>
+                <div className='flex cursor-pointer capitalize justify-center items-centert text-[1.7vw]  xl:text-[1.8vw] gap-2 md:gap-10 whitespace-nowrap'>
                     <div>about us </div>
                     <div>Services</div>
                     <div>Use Cases </div>

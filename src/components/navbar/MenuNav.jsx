@@ -45,7 +45,7 @@ const MenuNav = () => {
     }, [menu])
 
     return (
-        <div className='md:hidden'>
+        <div className='lg:hidden'>
             <div onClick={() => {
                 setmenu('open')
             }} className='fixed top-0 right-0 z-11 py-[2vw]  px-[4vw]  text-[5vw] '>
@@ -64,7 +64,7 @@ const MenuNav = () => {
                     <div className='active:scale-95 active:text-[#B9FF66]' onClick={() => { scrollToSection('usecase'), setmenu('close') }}>us case </div>
                     <div className='active:scale-95 active:text-[#B9FF66]' onClick={() => { scrollToSection('contact'), setmenu('close') }}>pricing </div>
                     <div className='active:scale-95 active:text-[#B9FF66]' onClick={() => { scrollToSection('contact'), setmenu('close') }}>blog   </div>
-                    <div className='border-1 px-[30px] py-[10px] active:scale-95 text-black bg-[#B9FF66] rounded-[10px] mt-[4vw]' onClick={() => { scrollToSection('contact') }}>Request a </div>
+                    <div className='border-1 font-semibold px-[30px] py-[10px] active:scale-95 text-[4vw] text-black bg-[#B9FF66] rounded-[10px] mt-[4vw]' onClick={() => { scrollToSection('contact') ,  setmenu('close') }}>Request a quote </div>
                 </div>
             </div>
         </div>

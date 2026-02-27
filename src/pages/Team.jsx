@@ -50,7 +50,7 @@ const Team = () => {
     return (
         <div className=''>
             <TeamHeading />
-            <div className='flex justify-between flex-wrap '>
+            <div className='flex justify-between gap-5 md:gap-0 md:flex-wrap md:overflow-hidden overflow-scroll'>
                {team.map((e)=>{
                 return <TeamCard dets={e}/>
                })}

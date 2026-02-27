@@ -7,11 +7,11 @@ const AboutNav = () => {
     return (
         <div className='w-full h-2/5  md:flex-row flex flex-col items-center'>
             <div className="backdrop-hue-rotate-30 text-white h-full md:h-[2vw] xl:h-[3.5vw]  w-full flex flex-col md:flex-row items-center justify-evenly md:justify-between font-[font1] ">
-                <div className='flex w-1/4 gap-4 items-center h-[13%] md:h-full '>
-                    <img className=' h-full   xl:h-1/2 object-cover invert-100' src={logo} alt="broken img" />
-                    <h1 className='md:text-[2.2vw] xl:text-[2vw] font-semibold  '>Positivus</h1>
+                <div className='flex md:w-1/4 gap-4 items-center h-[13%] md:h-full '>
+                    <img className=' h-2/3 md:h-full   xl:h-1/2 object-cover invert-100' src={logo} alt="broken img" />
+                    <h1 className='text-[4vw] md:text-[2.2vw] xl:text-[2vw] font-semibold  '>Positivus</h1>
                 </div>
-                <div className='flex text-center flex-col md:flex-row cursor-pointer capitalize justify-center items-centert text-[4.5vw] md:text-[1.7vw]  xl:text-[1.8vw] md:gap-2 md:gap-10 whitespace-nowrap'>
+                <div className='flex text-center flex-col md:flex-row cursor-pointer capitalize justify-center items-centert text-[3.7vw] md:text-[1.7vw]  xl:text-[1.8vw] md:gap-2 md:gap-10 whitespace-nowrap'>
                     <div>about us </div>
                     <div>Services</div>
                     <div>Use Cases </div>
